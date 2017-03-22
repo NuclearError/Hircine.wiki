@@ -15,12 +15,14 @@ Educational skills are different, in that their numeric value begins at 0 and ca
       {
         "skill": "reading",
         "title": "Literacy",
-        "progress": 10
+        "progress": 10,
+        "maxProgress": 200
       },
       {
         "skill": "unarmed",
         "title": "Brawling",
-        "progress": 5
+        "progress": 5,
+        "maxProgress": 500
       }
     ]
   }
